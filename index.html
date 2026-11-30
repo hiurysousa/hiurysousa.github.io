@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hiury sousa — ciência da computação, dados e ia</title>
+  <meta name="description" content="Portfólio de Hiury Sousa — estudante de Ciência da Computação no IFCE Aracati. Engenharia de dados, LLMs, RAG, orquestração e fundamentos em C e Python." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Header -->
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Hiury Sousa — início">h_</a>
+
+    <nav class="nav" aria-label="navegação principal">
+      <a href="#sobre" data-i18n="nav.about">sobre</a>
+      <a href="#trajetoria" data-i18n="nav.path">trajetória</a>
+      <a href="#projetos" data-i18n="nav.projects">projetos</a>
+      <a href="#habilidades" data-i18n="nav.skills">habilidades</a>
+      <a href="#estante" data-i18n="nav.books">estante</a>
+      <a href="#albuns" data-i18n="nav.albums">álbuns</a>
+    </nav>
+
+    <div class="header__actions">
+      <label class="lang-switch" aria-label="idioma">
+        <svg class="lang-switch__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+        </svg>
+        <select id="lang-select" aria-label="selecionar idioma">
+          <option value="pt" selected>português</option>
+          <option value="en">english</option>
+        </select>
+      </label>
+      <a class="cta-link" href="mailto:hiurysbsb@hotmail.com">
+        <span data-i18n="nav.contact">vamos conversar</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About -->
+    <section id="sobre" class="hero">
+      <figure class="hero__portrait">
+        <img
+          src="assets/images/hiury-perfil.jpg"
+          alt="Hiury Sousa apresentando o projeto PUD.AI no IFCE Campus Aracati"
+          loading="eager"
+        />
+      </figure>
+
+      <h1 class="hero__lead" data-i18n="hero.lead">
+        sou hiury sousa — estudante de ciência da computação no ifce aracati. construo aplicações com llms, rag e orquestração de dados, apoiado em uma formação sólida em c, estruturas de dados e bancos relacionais.
+      </h1>
+
+      <div class="hero__meta">
+        <div class="hero__resumes">
+          <a id="primary-cv" class="resume-link" href="assets/cv/HiurySousa-Estagio.pdf" target="_blank" rel="noopener">
+            <span data-i18n="hero.cvPrimary">baixar currículo (estágio)</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <span class="hero__resume-alts">
+            <a href="assets/cv/HiurySousa-Junior.pdf" target="_blank" rel="noopener" data-i18n="hero.cvJunior">versão júnior</a>
+            <span aria-hidden="true">·</span>
+            <a href="assets/cv/HiurySousa-EN.pdf" target="_blank" rel="noopener" data-i18n="hero.cvEnglish">english cv</a>
+          </span>
+        </div>
+
+        <p class="hero__note" data-i18n="hero.note">
+          aracati, ceará · previsão de formatura 06/2028 · 2º lugar na maratona de programação do ifce (2025).
+        </p>
+      </div>
+    </section>
+
+    <!-- Path / Experience -->
+    <section id="trajetoria" class="section">
+      <div class="section__heading">
+        <span class="section__index" data-i18n="path.index">trajetória</span>
+        <h2 data-i18n="path.title">por onde<br />venho passando.</h2>
+      </div>
+
+      <div class="section__body">
+        <p class="group-label" data-i18n="path.groupWork">experiência e projetos práticos</p>
+
+        <div class="experience-list">
+          <details class="experience__entry">
+            <summary>
+              <span class="experience__period">jan – mar 2025</span>
+              <span class="experience__main">
+                <span class="experience__org">hackeando processos</span>
+                <span class="experience__role" data-i18n="path.exp1Role">estagiário em ldr · dados</span>
+                <span class="tag" data-i18n="tag.internship">estágio</span>
+              </span>
+              <span class="experience__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="experience__detail">
+              <p data-i18n="path.exp1Desc">
+                coleta, higienização e estruturação de registros extraídos de plataforma comercial em planilhas organizadas. foco na integridade e confiabilidade da base usada diariamente nas análises e decisões da equipe.
+              </p>
+            </div>
+          </details>
+
+          <details class="experience__entry">
+            <summary>
+              <span class="experience__period">jul – set 2024</span>
+              <span class="experience__main">
+                <span class="experience__org">soulcode academy</span>
+                <span class="experience__role" data-i18n="path.exp2Role">reformulação de dashboards</span>
+                <span class="tag tag--solid" data-i18n="tag.project">projeto</span>
+              </span>
+              <span class="experience__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="experience__detail">
+              <p data-i18n="path.exp2Desc">
+                tratamento, análise e exposição de dados reais de três processos seletivos de uma edtech. orquestração de pipeline com apache airflow, limpeza em python, integrações em google sheets e painéis estratégicos no looker studio.
+              </p>
+            </div>
+          </details>
+
+          <details class="experience__entry">
+            <summary>
+              <span class="experience__period">out 2025</span>
+              <span class="experience__main">
+                <span class="experience__org">valetech · ifce aracati</span>
+                <span class="experience__role" data-i18n="path.exp3Role">maratona de programação · 2º lugar</span>
+                <span class="tag tag--dashed" data-i18n="tag.competition">competição</span>
+              </span>
+              <span class="experience__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="experience__detail">
+              <p data-i18n="path.exp3Desc">
+                segundo lugar geral em trio na maratona de programação aberta do ifce campus aracati, resolvendo problemas algorítmicos exclusivamente em c sob restrição de tempo.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <p class="group-label group-label--spaced" data-i18n="path.groupEdu">formação e certificações</p>
+
+        <div class="experience-list">
+          <details class="experience__entry">
+            <summary>
+              <span class="experience__period">2024 – 2028</span>
+              <span class="experience__main">
+                <span class="experience__org">ifce · campus aracati</span>
+                <span class="experience__role" data-i18n="path.edu1Role">ciência da computação</span>
+                <span class="tag tag--solid" data-i18n="tag.degree">graduação</span>
+              </span>
+              <span class="experience__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="experience__detail">
+              <p data-i18n="path.edu1Desc">
+                bacharelado em andamento (previsão 06/2028). disciplinas cursadas com foco prático em estrutura de dados, linguagem de programação i e ii, programação orientada a objetos, banco de dados i e ii e desenvolvimento mobile.
+              </p>
+            </div>
+          </details>
+
+          <details class="experience__entry">
+            <summary>
+              <span class="experience__period">jun – set 2024</span>
+              <span class="experience__main">
+                <span class="experience__org">soulcode academy</span>
+                <span class="experience__role" data-i18n="path.edu2Role">bootcamp analista de dados · 480h</span>
+                <span class="tag" data-i18n="tag.cert">certificação</span>
+              </span>
+              <span class="experience__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="experience__detail">
+              <p data-i18n="path.edu2Desc">
+                formação intensiva de 480 horas cobrindo google cloud platform (gcp), python, pandas, sql e nosql, etl, looker studio, power bi, pyspark e google sheets.
+              </p>
+            </div>
+          </details>
+
+          <details class="experience__entry">
+            <summary>
+              <span class="experience__period">2022 – 2025</span>
+              <span class="experience__main">
+                <span class="experience__org" data-i18n="path.edu3Org">curso em vídeo &amp; ufersa</span>
+                <span class="experience__role" data-i18n="path.edu3Role">python (120h), excel (40h) e git</span>
+                <span class="tag" data-i18n="tag.cert">certificação</span>
+              </span>
+              <span class="experience__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="experience__detail">
+              <p data-i18n="path.edu3Desc">
+                trilha completa de python 3 (mundos 1, 2 e 3 — 120h) e excel intermediário (40h) pelo curso em vídeo, cursos de extensão em python e git pela ufersa, além de oficina de front-end na valetech 2025.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Institutions Marquee -->
+    <div class="marquee" aria-label="instituições e contextos">
+      <div class="marquee__track">
+        <span>ifce aracati</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span>soulcode academy</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span>hackeando processos</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span>valetech</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span>ufersa</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span>curso em vídeo</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span>sebrae supernova</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <!-- duplicate for seamless loop -->
+        <span aria-hidden="true">ifce aracati</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span aria-hidden="true">soulcode academy</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span aria-hidden="true">hackeando processos</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span aria-hidden="true">valetech</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span aria-hidden="true">ufersa</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span aria-hidden="true">curso em vídeo</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+        <span aria-hidden="true">sebrae supernova</span>
+        <span class="marquee__sep" aria-hidden="true">/</span>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <section id="projetos" class="section">
+      <div class="section__heading">
+        <span class="section__index" data-i18n="projects.index">projetos</span>
+        <h2 data-i18n="projects.title">coisas que<br />construí.</h2>
+      </div>
+
+      <div class="section__body">
+        <div class="projects-list">
+          <!-- Project 1: PUD.AI -->
+          <article class="project">
+            <div class="project__header">
+              <h3>
+                <a href="https://github.com/hiurysousa/pud.ai" target="_blank" rel="noopener">
+                  pud.ai <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <span class="project__year">2026</span>
+            </div>
+            <p class="project__desc" data-i18n="projects.p1Desc">
+              aplicativo mobile gamificado que transforma os programas de unidades didáticas (puds) de ciência da computação do ifce em quizzes personalizados por disciplina e nível. o backend em fastapi combina orquestração de agentes com agno, modelos via openrouter e arquitetura rag (pypdf) para injetar o trecho exato do catálogo curricular como contexto — evitando alucinação e mantendo cada questão alinhada à ementa oficial. inclui autenticação firebase, firestore, xp, conquistas e ranking. construído em trio com witalo félix e guilherme carvalho.
+            </p>
+            <p class="project__stack">
+              rag · llm · agno · openrouter · fastapi · python · react native · expo · typescript · firebase
+            </p>
+            <details class="project__gallery-toggle">
+              <summary data-i18n="projects.p1Toggle">ver telas e apresentação</summary>
+              <div class="project__gallery">
+                <figure class="gallery-frame gallery-frame--wide">
+                  <img src="assets/images/pudai-time.jpg" alt="Apresentação do PUD.AI no IFCE Campus Aracati com Witalo Félix, Guilherme Carvalho e Hiury Sousa" loading="lazy" />
+                  <figcaption data-i18n="projects.p1Cap1">apresentação no ifce aracati</figcaption>
+                </figure>
+                <figure class="gallery-frame gallery-frame--phone">
+                  <img src="assets/images/pudai-inicio.jpg" alt="Tela inicial do aplicativo PUD.AI" loading="lazy" />
+                  <figcaption data-i18n="projects.p1Cap2">início e progresso</figcaption>
+                </figure>
+                <figure class="gallery-frame gallery-frame--phone">
+                  <img src="assets/images/pudai-disciplinas.jpg" alt="Tela de disciplinas do PUD.AI" loading="lazy" />
+                  <figcaption data-i18n="projects.p1Cap3">catálogo de disciplinas</figcaption>
+                </figure>
+                <figure class="gallery-frame gallery-frame--phone">
+                  <img src="assets/images/pudai-perfil.jpg" alt="Tela de perfil e XP no PUD.AI" loading="lazy" />
+                  <figcaption data-i18n="projects.p1Cap4">perfil, nível e xp</figcaption>
+                </figure>
+              </div>
+            </details>
+          </article>
+
+          <!-- Project 2: quiz-groq-llm -->
+          <article class="project">
+            <div class="project__header">
+              <h3>
+                <a href="https://github.com/hiurysousa/quiz-groq-llm" target="_blank" rel="noopener">
+                  quiz-groq-llm <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <span class="project__year">2025</span>
+            </div>
+            <p class="project__desc" data-i18n="projects.p2Desc">
+              sistema de quiz em python integrado à api da groq para correção automatizada de questões discursivas por llm. estruturado em torno de uma camada de serviço desacoplada (LLMService e CorrecaoUtil) que constrói prompts com retorno estruturado em json (nota, feedback e explicação), trata timeouts e rate limits internamente e suporta mocks nos testes unitários.
+            </p>
+            <p class="project__stack" data-i18n="projects.p2Stack">
+              python · groq api · llm · prompt engineering · poo · testes unitários · uml
+            </p>
+          </article>
+
+          <!-- Project 3: SoulCode Dashboard Redesign -->
+          <article class="project">
+            <div class="project__header">
+              <h3>
+                <span class="project__title-static" data-i18n="projects.p3Title">reformulação de dashboards · soulcode</span>
+              </h3>
+              <span class="project__year">2024</span>
+            </div>
+            <p class="project__desc" data-i18n="projects.p3Desc">
+              pipeline completo de tratamento, orquestração e visualização sobre dados reais de três processos seletivos. apache airflow na orquestração das rotinas, python na limpeza e padronização, google sheets nas integrações intermediárias e looker studio na entrega dos painéis de perfil e funil de aprovação.
+            </p>
+            <p class="project__stack" data-i18n="projects.p3Stack">
+              apache airflow · orquestração · python · pandas · google sheets · looker studio · etl
+            </p>
+            <details class="project__gallery-toggle">
+              <summary data-i18n="projects.p3Toggle">ver painel</summary>
+              <div class="project__gallery">
+                <figure class="gallery-frame gallery-frame--dash">
+                  <img src="assets/images/dash-soulcode.png" alt="Dashboard de visão dos inscritos da SoulCode em Looker Studio" loading="lazy" />
+                  <figcaption data-i18n="projects.p3Cap">kp1 — visão dos inscritos e funil de aprovação</figcaption>
+                </figure>
+              </div>
+            </details>
+          </article>
+
+          <!-- Project 4: ConcessioPro + projetoBD2 -->
+          <article class="project">
+            <div class="project__header">
+              <h3>
+                <a href="https://github.com/hiurysousa/Projeto-Final-POO" target="_blank" rel="noopener">
+                  concessiopro <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <span class="project__ampersand">&amp;</span>
+                <a href="https://github.com/hiurysousa/projetoBD2" target="_blank" rel="noopener">
+                  <span data-i18n="projects.p4Link2">concorrência bd ii</span> <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <span class="project__year">2025</span>
+            </div>
+            <p class="project__desc" data-i18n="projects.p4Desc">
+              dois olhares sobre o mesmo domínio de concessionária: um erp web completo em python, flask e supabase/postgresql (deploy serverless na vercel) para estoque, vendas, locações e financeiro; e uma api em fastapi + sqlite com transações BEGIN IMMEDIATE simulando dois vendedores concorrendo pelo mesmo veículo para garantir atomicidade e impedir venda duplicada.
+            </p>
+            <p class="project__stack" data-i18n="projects.p4Stack">
+              python · flask · fastapi · postgresql · supabase · sqlite · transações · pytest · ruff · vercel
+            </p>
+          </article>
+
+          <!-- Project 5: Análise PERSE + Esportes -->
+          <article class="project">
+            <div class="project__header">
+              <h3>
+                <a href="https://github.com/hiurysousa/analisePerse" target="_blank" rel="noopener">
+                  <span data-i18n="projects.p5Link1">análise perse</span> <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <span class="project__ampersand">&amp;</span>
+                <a href="https://github.com/hiurysousa/brasileirao-schedule-strength" target="_blank" rel="noopener">
+                  <span data-i18n="projects.p5Link2">dados esportivos</span> <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <span class="project__year">2024 – 2026</span>
+            </div>
+            <p class="project__desc" data-i18n="projects.p5Desc">
+              exploração dos dados abertos do governo federal sobre os R$ 97,7 bilhões em benefícios fiscais do programa perse (54.901 empresas) publicada em painel interativo no looker studio — acompanhada de projetos paralelos movidos por curiosidade, como força de tabela do brasileirão série a via dados da espn, nba 25–26 e análise social da copa de 2026.
+            </p>
+            <p class="project__stack" data-i18n="projects.p5Stack">
+              python · jupyter · pandas · looker studio · dados públicos · análise exploratória
+            </p>
+            <details class="project__gallery-toggle">
+              <summary data-i18n="projects.p5Toggle">ver painel perse</summary>
+              <div class="project__gallery">
+                <figure class="gallery-frame gallery-frame--dash">
+                  <img src="assets/images/dash-perse.png" alt="Dashboard de análise do Programa PERSE 2024" loading="lazy" />
+                  <figcaption data-i18n="projects.p5Cap">análise perse 2024 — 54.901 empresas e R$ 97,7 bi</figcaption>
+                </figure>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <!-- Subtle Academic Foundations Subsection -->
+        <div class="foundations">
+          <p class="group-label" data-i18n="foundations.label">cadernos de graduação</p>
+          <p class="foundations__intro" data-i18n="foundations.intro">
+            ferramentas mudam rápido; fundamentos ficam. mantenho públicos no github os repositórios das disciplinas base do ifce — onde a lógica acontece sem abstrações prontas.
+          </p>
+
+          <ul class="foundations__list">
+            <li>
+              <a href="https://github.com/hiurysousa/DisciplinaED" target="_blank" rel="noopener">
+                <span class="foundations__name">DisciplinaED <span class="arrow" aria-hidden="true">↗</span></span>
+                <span class="foundations__meta" data-i18n="foundations.ed">c · ponteiros, alocação dinâmica e estruturas de dados</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/hiurysousa/DisciplinaLPI" target="_blank" rel="noopener">
+                <span class="foundations__name">DisciplinaLPI <span class="arrow" aria-hidden="true">↗</span></span>
+                <span class="foundations__meta" data-i18n="foundations.lpi">c · listas heterogêneas e genéricas, pilhas, filas e arquivos</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/hiurysousa/POO_IFCE" target="_blank" rel="noopener">
+                <span class="foundations__name">POO_IFCE <span class="arrow" aria-hidden="true">↗</span></span>
+                <span class="foundations__meta" data-i18n="foundations.poo">python · orientação a objetos, programação funcional e modelagem</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills (Asymmetric right-aligned editorial column like deiv.com.br) -->
+    <section id="habilidades" class="section section--asymmetric">
+      <div class="section__heading">
+        <span class="section__index" data-i18n="skills.index">habilidades</span>
+        <h2 data-i18n="skills.title">o que uso<br />no dia a dia.</h2>
+      </div>
+
+      <div class="section__body">
+        <dl class="skills-list">
+          <div class="skills-group">
+            <dt data-i18n="skills.g1">ia, llms e orquestração</dt>
+            <dd data-i18n="skills.g1Val">LLMs, RAG, Agno, OpenRouter, Groq API, PyPDF, Apache Airflow, engenharia de prompts</dd>
+          </div>
+          <div class="skills-group">
+            <dt data-i18n="skills.g2">dados e visualização</dt>
+            <dd>Python, Pandas, SQL, ETL, Looker Studio, Power BI, Tableau, Google Sheets, Excel, Google Cloud</dd>
+          </div>
+          <div class="skills-group">
+            <dt data-i18n="skills.g3">linguagens</dt>
+            <dd>Python, C, SQL, TypeScript, JavaScript, Java</dd>
+          </div>
+          <div class="skills-group">
+            <dt data-i18n="skills.g4">back-end e apis</dt>
+            <dd>FastAPI, Flask, Django, REST APIs, Pytest, Poetry, Ruff</dd>
+          </div>
+          <div class="skills-group">
+            <dt data-i18n="skills.g5">front-end e mobile</dt>
+            <dd>React Native, Expo, HTML5, CSS3, Vercel</dd>
+          </div>
+          <div class="skills-group">
+            <dt data-i18n="skills.g6">bancos de dados</dt>
+            <dd>PostgreSQL, Supabase, Cloud Firestore, Firebase Auth, SQLite, SQLAlchemy</dd>
+          </div>
+          <div class="skills-group">
+            <dt data-i18n="skills.g7">idiomas</dt>
+            <dd data-i18n="skills.g7Val">português (nativo), inglês (leitura e escrita intermediárias)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Books Shelf (Full-bleed infinite grayscale-to-color carousel inspired by deiv.com.br) -->
+    <section id="estante" class="section">
+      <div class="section__heading">
+        <span class="section__index" data-i18n="books.index">leitura</span>
+        <h2 data-i18n="books.title">na<br />estante.</h2>
+      </div>
+
+      <div class="section__body">
+        <p class="section__intro" data-i18n="books.intro">
+          livros que moldaram como penso código, atenção e narrativa — passe o mouse para revelar as cores ou arraste a estante.
+        </p>
+
+        <div class="loop bleed loop--books" data-loop="books">
+          <ul class="loop__track" tabindex="0" aria-label="estante de livros">
+            <!-- Populated by script.js (3x seamless infinite loop) -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Favorite Albums Exhibition -->
+    <section id="albuns" class="section">
+      <div class="section__heading">
+        <span class="section__index" data-i18n="albums.index">música</span>
+        <h2 data-i18n="albums.title">em<br />rotação.</h2>
+      </div>
+
+      <div class="section__body">
+        <p class="section__intro" data-i18n="albums.intro">
+          quatro discos que acompanham a rotina de estudo e código — do ceará ao soul, do peso rítmico à engenharia analógica.
+        </p>
+
+        <ol class="albums-grid" id="albums-grid">
+          <!-- Populated by script.js -->
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <p class="footer__eyebrow" data-i18n="footer.contact">contato</p>
+        <a class="footer__email" href="mailto:hiurysbsb@hotmail.com">hiurysbsb@hotmail.com</a>
+        <p class="footer__muted">aracati, ceará · +55 85 99633-7265</p>
+
+        <div class="footer__resumes">
+          <a href="assets/cv/HiurySousa-Estagio.pdf" target="_blank" rel="noopener" data-i18n="footer.cvIntern">currículo estágio (pt-br) ↓</a>
+          <a href="assets/cv/HiurySousa-Junior.pdf" target="_blank" rel="noopener" data-i18n="footer.cvJr">currículo júnior (pt-br) ↓</a>
+          <a href="assets/cv/HiurySousa-EN.pdf" target="_blank" rel="noopener" data-i18n="footer.cvEn">resume (english) ↓</a>
+        </div>
+      </div>
+
+      <div class="footer__col footer__col--right">
+        <p class="footer__eyebrow" data-i18n="footer.links">links</p>
+        <ul class="footer__links">
+          <li><a href="https://github.com/hiurysousa" target="_blank" rel="noopener">github <span class="arrow">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/hiurysousa/" target="_blank" rel="noopener">linkedin <span class="arrow">↗</span></a></li>
+        </ul>
+
+        <div class="footer__bottom">
+          <span>© 2026 hiury sousa</span>
+          <a href="#top" data-i18n="footer.top">voltar ao topo ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
