@@ -134,7 +134,7 @@
       "hero.cvJunior": "versão júnior",
       "hero.cvEnglish": "english cv",
       "hero.note":
-        "aracati, ceará · previsão de formatura 06/2028 · 2º lugar na maratona de programação do ifce (2025).",
+        'aracati, ceará · previsão de formatura 06/2028 · <a href="https://lnkd.in/p/dmnfXMva" target="_blank" rel="noopener">1º lugar (2026)</a> e <a href="https://lnkd.in/p/dT6zngZF" target="_blank" rel="noopener">2º lugar (2025)</a> na maratona de programação do ifce.',
       "path.index": "trajetória",
       "path.title": "por onde<br />venho passando.",
       "path.groupWork": "experiência e projetos práticos",
@@ -147,6 +147,10 @@
       "path.exp3Role": "maratona de programação · 2º lugar",
       "path.exp3Desc":
         "segundo lugar geral em trio na maratona de programação aberta do ifce campus aracati, resolvendo problemas algorítmicos exclusivamente em c sob restrição de tempo.",
+      "path.exp4Role": "maratona de programação · 1º lugar",
+      "path.exp4Desc":
+        "primeiro lugar geral na maratona de programação aberta do ifce campus aracati, resolvendo problemas algorítmicos sob restrição de tempo.",
+      "path.viewLinkedin": "ver publicação no linkedin",
       "path.groupEdu": "formação e certificações",
       "path.edu1Role": "ciência da computação",
       "path.edu1Desc":
@@ -243,7 +247,7 @@
       "hero.cvJunior": "pt-br junior",
       "hero.cvEnglish": "pt-br internship",
       "hero.note":
-        "aracati, ceará, brazil · expected graduation 06/2028 · 2nd place at ifce programming marathon (2025).",
+        'aracati, ceará, brazil · expected graduation 06/2028 · <a href="https://lnkd.in/p/dmnfXMva" target="_blank" rel="noopener">1st place (2026)</a> &amp; <a href="https://lnkd.in/p/dT6zngZF" target="_blank" rel="noopener">2nd place (2025)</a> at ifce programming marathon.',
       "path.index": "path",
       "path.title": "where i've<br />been.",
       "path.groupWork": "experience & applied projects",
@@ -256,6 +260,10 @@
       "path.exp3Role": "programming marathon · 2nd place",
       "path.exp3Desc":
         "placed 2nd overall in a team of three at the ifce aracati open programming marathon, solving algorithmic challenges exclusively in c under time pressure.",
+      "path.exp4Role": "programming marathon · 1st place",
+      "path.exp4Desc":
+        "placed 1st overall at the ifce aracati open programming marathon, solving algorithmic challenges under time pressure.",
+      "path.viewLinkedin": "view post on linkedin",
       "path.groupEdu": "education & certifications",
       "path.edu1Role": "b.sc. in computer science",
       "path.edu1Desc":
